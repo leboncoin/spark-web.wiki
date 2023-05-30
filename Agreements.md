@@ -1,7 +1,7 @@
 ## Managing Dependencies within Spark components
 
-- Use **fixed version** for (external packages) **dependencies** or **devDependencies**, except for [StoryBook dependencies](https://github.com/search?q=repo%3Aadevinta%2Fspark+%22%40storybook&type=code), they should be set with the **range** version (^) and need to be updated with an [upgrade script](https://storybook.js.org/docs/react/configure/upgrading#upgrade-script): `npx storybook@latest upgrade`.
-- Use **range version** (^) for **peerDependencies** or when referencing **Spark** packages.
+- Use **fixed version** for (external packages) **dependencies** or **devDependencies**
+- Use **range version** (^) for **peerDependencies** or when referencing **Spark** packages
 
 ***
 
@@ -24,4 +24,4 @@ Example:
 ## Managing Storybook Dependencies:
 storybook@latest upgrade`.
 - Use **range version** (^)
-- When an update is needed, run the [dedicated script](https://storybook.js.org/docs/react/configure/upgrading#upgrade-script): `npx storybook@latest upgrade`.
+- When an update is needed, run the [dedicated script](https://storybook.js.org/docs/react/configure/upgrading#upgrade-script): `npx storybook@latest upgrade`
