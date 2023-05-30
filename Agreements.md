@@ -5,7 +5,7 @@
 
 ***
 
-example:
+Example:
 ```json
 "dependencies": {
   "@radix-ui/some-component": "1.0.2",
