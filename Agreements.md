@@ -22,6 +22,5 @@ Example:
 ```
 
 ## Managing Storybook Dependencies:
-storybook@latest upgrade`.
 - Use **range version** (^)
 - When an update is needed, run the [dedicated script](https://storybook.js.org/docs/react/configure/upgrading#upgrade-script): `npx storybook@latest upgrade`
