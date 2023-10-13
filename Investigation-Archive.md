@@ -1,0 +1,1 @@
+- [Updating Vitest breaks most tests](https://github.com/adevinta/spark/issues/1492)
